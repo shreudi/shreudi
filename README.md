@@ -20,7 +20,7 @@
 
 ### ˗ˏˋ currently working on ´ˎ˗
 
-<img src="https://cdn.simpleicons.org/git/e8e0d0" height="16" align="absmiddle" alt="Git"> **[matus-shell](https://github.com/shreudi)** - A custom desktop shell environment for Linux Hyprland
+<img src="https://cdn.simpleicons.org/git/e8e0d0" height="16" align="absmiddle" alt="Git"> **[matus-shell](https://github.com/shreudi/matus-shell)** - A custom desktop shell environment for Linux Hyprland
 
 ---
 
